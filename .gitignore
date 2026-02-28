@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+dist/
+build/
+android/
+
+# Ionic / Capacitor
+.idea/
+.gradle/
+.cache/
+local.properties
+capacitor.config.json
+
+# Env
+.env
+
+# OS
+.DS_Store
+
+# Generated APK, AAB, etc.
+*.apk
+*.aab
+*.jar
+*.zip
+*.tar.gz
